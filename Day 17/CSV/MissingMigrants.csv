@@ -1,0 +1,781 @@
+﻿Region of Incident,Incident Date,Incident Year,Month,Number of Dead,Number of Females,Number of Males,Country of Incident,Cause of Death,Lat,Lon
+Europe,2014-01-16,2014,January,1,,1,Russian Federation,"Harsh environmental conditions / lack of adequate shelter, food, water",59.1551,28
+Europe,2014-01-30,2014,January,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9355,2
+Europe,2014-03-09,2014,March,1,,1,France,Violence,50.9365,2
+Europe,2014-03-12,2014,March,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9686,2
+Europe,2014-03-14,2014,March,1,,1,France,Mixed or unknown,50.950273,2
+Europe,2014-03-15,2014,March,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9688,2
+Europe,2014-05-07,2014,May,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9513,1.85869
+Europe,2014-05-23,2014,May,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9513,1.85869
+Europe,2014-07-24,2014,July,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,50.9584,0
+Europe,2014-08-16,2014,August,1,,1,United Kingdom of Great Britain and Northern Ireland,Violence,51.4616,0.345211
+Europe,2014-07-10,2014,July,1,,1,Norway,Drowning,50.9815873,1.810620814
+Europe,2014-07-10,2014,July,1,,1,Netherlands,Drowning,51.00534374,1.826413661
+Europe,2014-10-20,2014,October,1,1,0,France,Vehicle accident / death linked to hazardous transport,50.951314,1.85869
+Europe,2014-10-24,2014,October,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9513,1.85869
+Europe,2014-11-19,2014,November,2,,,France,Vehicle accident / death linked to hazardous transport,50.9966,2.2574
+Europe,2014-11-30,2014,November,4,,4,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",43.7871261,22.3723774
+Europe,2014-12-01,2014,December,1,,1,France,Vehicle accident / death linked to hazardous transport,50.8476,2
+Europe,2014-12-12,2014,December,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,51.1208,1.0437
+Europe,2015-01-03,2015,January,1,,1,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.1689113,21.528736
+Europe,2015-01-08,2015,January,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,42.2065073,21.201435
+Europe,2015-02-14,2015,February,1,,1,France,Violence,50.9513,1.85869
+Europe,2015-04-23,2015,April,14,,,North Macedonia,Vehicle accident / death linked to hazardous transport,41.7164563,21.772297
+Europe,2015-04-24,2015,April,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.9973462,21.427996
+Europe,2015-05-12,2015,May,1,,1,France,Vehicle accident / death linked to hazardous transport,45.732148,4.999428
+Europe,2015-06-01,2015,June,1,,1,France,Vehicle accident / death linked to hazardous transport,50.923585,1.81754
+Europe,2015-06-18,2015,June,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,51.47115,-0.456487
+Europe,2015-06-26,2015,June,1,,1,France,Vehicle accident / death linked to hazardous transport,46.227638,2.213749
+Europe,2015-06-29,2015,June,1,1,,France,Vehicle accident / death linked to hazardous transport,49.6107,2.10938
+Europe,2015-07-07,2015,July,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9143,1.80038
+Europe,2015-07-13,2015,July,1,,1,France,Vehicle accident / death linked to hazardous transport,51.0179,1.47455
+Europe,2015-07-15,2015,July,1,,1,Hungary,Vehicle accident / death linked to hazardous transport,46.186966,19.991362
+Europe,2015-07-16,2015,July,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9513,1.85869
+Europe,2015-07-19,2015,July,1,,1,France,Drowning,49.3824,2.10938
+Europe,2015-07-24,2015,July,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,51.0960291,1.037927
+Europe,2015-07-24,2015,July,1,1,,France,Vehicle accident / death linked to hazardous transport,50.0035406,2.171916
+Europe,2015-07-24,2015,July,1,,1,France,Drowning,50.9264539,1.796832
+Europe,2015-07-27,2015,July,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9513,1.85869
+Europe,2015-07-29,2015,July,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9513,1.85869
+Europe,2015-08-27,2015,August,71,8,59,Austria,Vehicle accident / death linked to hazardous transport,48.2081743,16.373819
+Europe,2015-09-01,2015,September,1,,1,Greece,Drowning,40.9424403,21.943246
+Europe,2015-09-04,2015,September,1,,1,Hungary,Vehicle accident / death linked to hazardous transport,47.4760233,18.900956
+Europe,2015-09-04,2015,September,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.858969,25.853259
+Europe,2015-09-10,2015,September,1,,,Hungary,Vehicle accident / death linked to hazardous transport,46.247356,20.090216
+Europe,2015-09-12,2015,September,1,,,Netherlands,Vehicle accident / death linked to hazardous transport,52.3105386,4.768274
+Europe,2015-09-18,2015,September,1,,1,France,Vehicle accident / death linked to hazardous transport,50.91767393,1.794802
+Europe,2015-09-15,2015,September,1,,1,France,Sickness / lack of access to adequate healthcare,50.966392,1.862325
+Europe,2015-09-24,2015,September,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9232,1.78285
+Europe,2015-09-29,2015,September,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9513,1.85869
+Europe,2015-09-29,2015,September,1,,1,France,Vehicle accident / death linked to hazardous transport,50.937235,1.890964
+Europe,2015-09-30,2015,September,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9223,1.78408
+Europe,2015-10-05,2015,October,1,,,Serbia,Vehicle accident / death linked to hazardous transport,42.3092,21.6499
+Europe,2015-10-14,2015,October,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,51.299076,0.51688
+Europe,2015-10-15,2015,October,1,1,,France,Vehicle accident / death linked to hazardous transport,50.938146,1.840737
+Europe,2015-10-15,2015,October,1,,,France,Vehicle accident / death linked to hazardous transport,50.9364,1.79995
+Europe,2015-10-15,2015,October,1,,1,Bulgaria,Violence,42.3452,27.1813
+Europe,2015-10-16,2015,October,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9364,1.79995
+Europe,2015-10-26,2015,October,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9518803,1.833937
+Europe,2015-10-28,2015,October,1,1,,Austria,Sickness / lack of access to adequate healthcare,48.2568653,12.951881
+Europe,2015-10-31,2015,October,1,1,,Croatia,"Harsh environmental conditions / lack of adequate shelter, food, water",45.2604317,19.170648
+Europe,2015-11-13,2015,November,1,1,,Greece,Vehicle accident / death linked to hazardous transport,40.8781198,26.155459
+Europe,2015-11-13,2015,November,2,,,Slovenia,Sickness / lack of access to adequate healthcare,46.552688,15.663439
+Europe,2015-11-17,2015,November,2,,2,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,52.783148,-1.67928
+Europe,2015-12-02,2015,December,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9518803,1.833937
+Europe,2015-12-03,2015,December,1,,1,Greece,Accidental death,40.930111,21.771839
+Europe,2015-12-03,2015,December,1,1,1,France,Vehicle accident / death linked to hazardous transport,50.9518803,1.833937
+Europe,2015-12-19,2015,December,1,,1,Italy,Accidental death,40.067293,9.175777
+Europe,2015-12-28,2015,December,1,,,France,Vehicle accident / death linked to hazardous transport,51.016352,2.399438
+Europe,2015-12-31,2015,December,2,,2,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",43.080295,23.703613
+Europe,2015-07-29,2015,July,1,,,France,Vehicle accident / death linked to hazardous transport,48.88169885,2.355646
+Europe,2015-10-14,2015,October,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,51.29458858,0.476694
+Europe,2015-11-18,2015,November,2,,2,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,52.8140281,-1.637136
+Europe,2015-11-20,2015,November,1,,1,France,Vehicle accident / death linked to hazardous transport,50.99989669,2.30601
+Europe,2015-12-28,2015,December,1,,1,France,Vehicle accident / death linked to hazardous transport,50.97915024,2.238719
+Europe,2015-10-15,2015,October,1,,1,France,Drowning,51.006435,2.059331
+Europe,2016-01-10,2016,January,1,,1,France,Vehicle accident / death linked to hazardous transport,48.726243,2.363059
+Europe,2016-01-17,2016,January,1,,1,Russian Federation,"Harsh environmental conditions / lack of adequate shelter, food, water",66.929981,30.23136
+Europe,2016-01-20,2016,January,1,,1,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",42.847266,22.758562
+Europe,2016-01-23,2016,January,1,,1,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",42.847266,22.758562
+Europe,2016-01-23,2016,January,1,,1,Italy,Vehicle accident / death linked to hazardous transport,43.617847,13.491304
+Europe,2016-01-25,2016,January,1,,1,Greece,Violence,41.002361,22.841811
+Europe,2016-02-07,2016,February,2,,,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",41.935835,27.529346
+Europe,2016-02-10,2016,February,1,,1,France,Drowning,50.974732,1.873766
+Europe,2016-02-12,2016,February,1,,1,Serbia,Vehicle accident / death linked to hazardous transport,46.091062,19.636974
+Europe,2016-03-02,2016,March,1,,1,France,Sickness / lack of access to adequate healthcare,50.95188,1.833937
+Europe,2016-03-11,2016,March,1,,1,Austria,Vehicle accident / death linked to hazardous transport,48.457552,13.432637
+Europe,2016-03-14,2016,March,3,1,2,North Macedonia,Drowning,41.134742,22.501628
+Europe,2016-03-23,2016,March,2,,2,Bulgaria,Mixed or unknown,41.973615,27.52643
+Europe,2016-03-31,2016,March,1,,1,France,Vehicle accident / death linked to hazardous transport,50.95188,1.833937
+Europe,2016-04-01,2016,April,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,51.744363,-1.450084
+Europe,2016-05-09,2016,May,1,,1,France,Vehicle accident / death linked to hazardous transport,50.95188,1.833937
+Europe,2016-05-28,2016,May,1,,1,France,Vehicle accident / death linked to hazardous transport,50.95188,1.833937
+Europe,2016-06-01,2016,June,1,,1,Serbia,Drowning,46.029767,20.022026
+Europe,2016-06-07,2016,June,1,,1,Belgium,Vehicle accident / death linked to hazardous transport,50.900458,4.481
+Europe,2016-07-04,2016,July,1,,1,France,Vehicle accident / death linked to hazardous transport,50.972636,1.890742
+Europe,2016-07-12,2016,July,1,1,,France,Vehicle accident / death linked to hazardous transport,50.965429,1.900613
+Europe,2016-07-20,2016,July,1,,1,France,Vehicle accident / death linked to hazardous transport,50.95188,1.833937
+Europe,2016-07-26,2016,July,1,,1,France,Violence,50.95188,1.833937
+Europe,2016-07-27,2016,July,1,,1,France,Mixed or unknown,50.95188,1.833937
+Europe,2016-08-22,2016,August,1,,1,France,Violence,50.95188,1.833937
+Europe,2016-08-24,2016,August,1,,1,Serbia,Violence,43.286879,21.901946
+Europe,2016-09-06,2016,September,1,,1,France,Accidental death,43.801316,7.457542
+Europe,2016-09-10,2016,September,1,,,Spain,Mixed or unknown,37.261167,-6.955913
+Europe,2016-09-11,2016,September,6,,3,Bulgaria,Drowning,43.808595,22.904275
+Europe,2016-09-16,2016,September,1,,1,France,Vehicle accident / death linked to hazardous transport,50.95188,1.833937
+Europe,2016-09-19,2016,September,1,,1,Greece,Violence,38.249009,21.710586
+Europe,2016-09-24,2016,September,1,,1,France,Vehicle accident / death linked to hazardous transport,50.95188,1.833937
+Europe,2016-10-09,2016,October,1,,1,France,Vehicle accident / death linked to hazardous transport,50.95188,1.833937
+Europe,2016-10-09,2016,October,1,1,,Italy,Vehicle accident / death linked to hazardous transport,43.801171,7.592028
+Europe,2016-10-12,2016,October,1,,1,Greece,Drowning,41.344216,26.099692
+Europe,2016-10-14,2016,October,1,,1,France,Vehicle accident / death linked to hazardous transport,50.95188,1.833937
+Europe,2016-10-18,2016,October,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,51.101895,0.983392
+Europe,2016-10-18,2016,October,1,,1,France,Violence,50.529874,2.626163
+Europe,2016-10-23,2016,October,1,,1,France,Vehicle accident / death linked to hazardous transport,43.438278,6.469109
+Europe,2016-10-26,2016,October,1,,,France,Vehicle accident / death linked to hazardous transport,50.95188,1.833937
+Europe,2016-11-16,2016,November,1,1,,Italy,Vehicle accident / death linked to hazardous transport,46.099171,10.774699
+Europe,2016-11-21,2016,November,1,,1,Serbia,Violence,44.819432,20.394488
+Europe,2016-11-21,2016,November,1,,1,Italy,Vehicle accident / death linked to hazardous transport,46.489231,11.312138
+Europe,2016-11-21,2016,November,1,,1,Italy,Drowning,43.79768,7.601407
+Europe,2016-11-23,2016,November,1,,1,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",43.159215,23.338149
+Europe,2016-11-23,2016,November,1,,1,Serbia,Violence,45.040846,19.228588
+Europe,2016-12-03,2016,December,2,1,1,Austria,Vehicle accident / death linked to hazardous transport,47.48925,12.047002
+Europe,2016-12-23,2016,December,1,,1,Italy,Vehicle accident / death linked to hazardous transport,43.78918,7.511683
+Europe,2016-12-24,2016,December,1,,1,France,Vehicle accident / death linked to hazardous transport,51.033308,2.211838
+Europe,2016-12-26,2016,December,1,1,,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",43.573664,22.448596
+Europe,2016-12-29,2016,December,3,,,Serbia,Vehicle accident / death linked to hazardous transport,44.642491,20.220859
+Europe,2016-01-03,2016,January,1,,1,France,Vehicle accident / death linked to hazardous transport,51.021858,2.356864
+Europe,2016-09-01,2016,September,1,,1,France,Mixed or unknown,50.95129,1.858686
+Europe,2017-01-02,2017,January,1,1,,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",42.3833314,27.6611762
+Europe,2017-01-03,2017,January,1,,1,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.3454098,26.4808109
+Europe,2017-01-06,2017,January,2,,,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",42.0125,27.6064223
+Europe,2017-01-14,2017,January,1,,1,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",40.8863787,26.1774086
+Europe,2017-01-21,2017,January,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9518803,1.8339367
+Europe,2017-11-21,2017,November,1,1,,Croatia,Vehicle accident / death linked to hazardous transport,45.15232183,19.13310557
+Europe,2017-11-22,2017,November,1,,1,Greece,Mixed or unknown,41.2443761,26.1359431
+Europe,2017-02-03,2017,February,1,,1,Hungary,Drowning,46.177566,19.679562
+Europe,2017-02-05,2017,February,1,,1,Italy,Vehicle accident / death linked to hazardous transport,43.7996518,7.5907284
+Europe,2017-02-12,2017,February,1,,1,Serbia,"Harsh environmental conditions / lack of adequate shelter, food, water",43.0972495,22.8502873
+Europe,2017-02-17,2017,February,1,,1,France,Vehicle accident / death linked to hazardous transport,43.5551788,6.9788798
+Europe,2017-02-27,2017,February,1,,1,Switzerland,Vehicle accident / death linked to hazardous transport,45.8430697,9.0001803
+Europe,2017-03-11,2017,March,1,,1,France,Vehicle accident / death linked to hazardous transport,50.99475146,2.27785776
+Europe,2017-03-21,2017,March,1,,1,France,Mixed or unknown,43.794087,7.5158895
+Europe,2017-04-01,2017,April,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,52.064073,-1.3736467
+Europe,2017-04-05,2017,April,1,,,Italy,Vehicle accident / death linked to hazardous transport,45.7863243,12.8106888
+Europe,2017-04-21,2017,April,1,,1,Italy,Sickness / lack of access to adequate healthcare,41.111268,16.7755346
+Europe,2017-04-24,2017,April,1,,1,Greece,Vehicle accident / death linked to hazardous transport,41.1378552,24.8776355
+Europe,2017-05-02,2017,May,1,,1,France,Vehicle accident / death linked to hazardous transport,48.8809481,2.353125
+Europe,2017-05-19,2017,May,1,,1,France,Vehicle accident / death linked to hazardous transport,43.5488264,6.98589793
+Europe,2017-05-24,2017,May,1,,1,France,Vehicle accident / death linked to hazardous transport,43.54884166,6.98660195
+Europe,2017-06-01,2017,June,1,,,Greece,Vehicle accident / death linked to hazardous transport,37.9603066,23.7261772
+Europe,2017-06-04,2017,June,9,,,Bulgaria,Vehicle accident / death linked to hazardous transport,41.7309539,26.0817814
+Europe,2017-06-08,2017,June,1,,1,Germany,Vehicle accident / death linked to hazardous transport,47.9228547,12.0702646
+Europe,2017-07-01,2017,July,1,,,Italy,Mixed or unknown,43.7912366,7.6075864
+Europe,2017-07-12,2017,July,1,,1,Italy,Vehicle accident / death linked to hazardous transport,43.7895982,7.5310874
+Europe,2017-07-22,2017,July,1,,1,Belgium,Vehicle accident / death linked to hazardous transport,50.8605262,4.3617873
+Europe,2017-08-03,2017,August,1,,1,France,Vehicle accident / death linked to hazardous transport,50.93368392,1.99462745
+Europe,2017-08-16,2017,August,1,,1,Italy,Vehicle accident / death linked to hazardous transport,43.7974991,7.5959369
+Europe,2017-08-26,2017,August,1,,1,France,Vehicle accident / death linked to hazardous transport,43.5488401,6.9866038
+Europe,2017-08-27,2017,August,2,,2,Greece,Vehicle accident / death linked to hazardous transport,41.17750678,26.2195368
+Europe,2017-09-07,2017,September,1,,1,Italy,Vehicle accident / death linked to hazardous transport,37.3088512,13.5857528
+Europe,2017-09-26,2017,September,1,,1,Romania,Sickness / lack of access to adequate healthcare,45.78889528,20.69136023
+Europe,2017-09-27,2017,September,1,,1,France,Vehicle accident / death linked to hazardous transport,50.13133341,1.80936718
+Europe,2017-10-08,2017,October,1,,1,Germany,Vehicle accident / death linked to hazardous transport,50.05056277,9.69900077
+Europe,2017-10-16,2017,October,1,,1,Spain,Vehicle accident / death linked to hazardous transport,42.4181324,2.8739219
+Europe,2017-10-30,2017,October,1,,1,Italy,Vehicle accident / death linked to hazardous transport,46.1258898,13.20250291
+Europe,2017-11-01,2017,November,1,,1,Italy,Vehicle accident / death linked to hazardous transport,46.48436874,11.34169584
+Europe,2017-11-28,2017,November,4,,,Greece,Vehicle accident / death linked to hazardous transport,40.937607,24.412866
+Europe,2017-11-08,2017,November,1,1,,Greece,Drowning,41.0393221,26.33093884
+Europe,2017-12-21,2017,December,1,,1,France,Vehicle accident / death linked to hazardous transport,50.95302026,1.9191108
+Europe,2017-12-27,2017,December,1,,1,France,Accidental death,43.76723018,7.44834812
+Europe,2017-12-28,2017,December,1,,1,Greece,Drowning,40.97682014,26.30950928
+Europe,2017-12-29,2017,December,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9340765,1.9102149
+Europe,2017-11-04,2017,November,1,,1,Belgium,Vehicle accident / death linked to hazardous transport,51.07807,3.440429
+Europe,2017-12-26,2017,December,1,,1,Croatia,Drowning,45.721183,18.863314
+Europe,2018-01-02,2018,January,,,,Slovenia,Drowning,45.5597062,15.2988207
+Europe,2018-01-09,2018,January,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9377278,1.9495066
+Europe,2018-01-11,2018,January,1,,1,Italy,Vehicle accident / death linked to hazardous transport,44.4382465,11.5695136
+Europe,2018-01-13,2018,January,1,,1,Italy,Vehicle accident / death linked to hazardous transport,46.4982953,11.3547582
+Europe,2018-01-14,2018,January,1,,1,France,Vehicle accident / death linked to hazardous transport,43.7743355,7.4931567
+Europe,2018-01-20,2018,January,1,,1,Switzerland,Vehicle accident / death linked to hazardous transport,45.8484251,9.0077495
+Europe,2018-01-28,2018,January,1,,1,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.6588264,26.4861839
+Europe,2018-01-29,2018,January,1,,1,Belgium,Vehicle accident / death linked to hazardous transport,51.1932079,3.0811773
+Europe,2018-01-30,2018,January,1,,1,Croatia,"Harsh environmental conditions / lack of adequate shelter, food, water",45.7503224,18.7472778
+Europe,2018-01-31,2018,January,1,,1,Croatia,Drowning,45.4880926,15.3863777
+Europe,2018-03-03,2018,March,1,,1,Greece,Drowning,40.73037078,26.0403877
+Europe,2018-03-12,2018,March,1,,1,Greece,Mixed or unknown,40.73097733,26.0548943
+Europe,2018-03-17,2018,March,2,,,Greece,Vehicle accident / death linked to hazardous transport,41.15214243,24.88752017
+Europe,2018-03-20,2018,March,1,,1,Greece,Vehicle accident / death linked to hazardous transport,38.277998,21.764864
+Europe,2018-03-24,2018,March,2,,2,Greece,Violence,40.85773525,25.88608045
+Europe,2018-03-24,2018,March,1,1,,Italy,Sickness / lack of access to adequate healthcare,45.0360233,7.6740315
+Europe,2018-03-28,2018,March,1,,1,France,Vehicle accident / death linked to hazardous transport,50.6109683,3.0349045
+Europe,2018-04-04,2018,April,1,,1,Greece,Drowning,40.89569549,26.25238951
+Europe,2018-04-09,2018,April,1,,1,Slovenia,Drowning,45.56944084,15.29916403
+Europe,2018-04-10,2018,April,1,,1,Slovenia,Drowning,45.56817903,15.29847739
+Europe,2018-04-20,2018,April,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.67158637,22.89549561
+Europe,2018-04-22,2018,April,1,,1,Croatia,Drowning,45.64591897,15.35740171
+Europe,2018-04-29,2018,April,1,,1,Croatia,Drowning,45.18566015,15.53133018
+Europe,2018-04-30,2018,April,1,,1,Slovenia,Drowning,45.46626716,15.35157625
+Europe,2018-04-30,2018,April,1,,1,Croatia,Drowning,45.61467533,15.30807973
+Europe,2018-05-04,2018,May,1,,1,Greece,Violence,38.22913369,21.72051161
+Europe,2018-05-09,2018,May,1,1,,France,Drowning,44.84236,6.5803
+Europe,2018-05-14,2018,May,1,,1,Greece,Drowning,40.90201462,26.25263263
+Europe,2018-05-17,2018,May,1,,,Croatia,Mixed or unknown,45.2551786,15.41254493
+Europe,2018-05-17,2018,May,1,1,,Belgium,Violence,50.48840737,3.976906143
+Europe,2018-05-18,2018,May,1,,1,France,Mixed or unknown,44.93716694,6.710634688
+Europe,2018-05-20,2018,May,1,,1,Croatia,Drowning,45.05937999,15.7457134
+Europe,2018-05-21,2018,May,1,,1,Slovenia,Drowning,45.64607273,15.34339613
+Europe,2018-05-25,2018,May,1,,1,Italy,"Harsh environmental conditions / lack of adequate shelter, food, water",45.07430392,6.656322815
+Europe,2018-06-01,2018,June,,,,Slovenia,Drowning,45.63466475,15.34631892
+Europe,2018-06-03,2018,June,1,,1,Croatia,Drowning,45.4602058,15.3453479
+Europe,2018-06-06,2018,June,1,,1,Italy,Accidental death,45.49640658,12.22799436
+Europe,2018-06-08,2018,June,5,1,3,Greece,Vehicle accident / death linked to hazardous transport,40.98790253,24.60032022
+Europe,2018-06-10,2018,June,1,,1,Greece,Vehicle accident / death linked to hazardous transport,38.2279605,21.7216441
+Europe,2018-06-10,2018,June,1,,1,Italy,Vehicle accident / death linked to hazardous transport,43.63694407,13.37611759
+Europe,2018-06-11,2018,June,1,,1,France,Vehicle accident / death linked to hazardous transport,50.99472445,2.277085286
+Europe,2018-06-15,2018,June,1,,1,Croatia,Violence,45.19003082,15.78810844
+Europe,2018-06-19,2018,June,1,,1,Belgium,Vehicle accident / death linked to hazardous transport,50.8657821,4.2925975
+Europe,2018-06-21,2018,June,1,,1,Italy,Drowning,43.78553255,7.620155941
+Europe,2018-06-21,2018,June,7,,,Greece,Drowning,40.8977747,26.25235575
+Europe,2018-06-25,2018,June,2,,2,North Macedonia,Vehicle accident / death linked to hazardous transport,41.65955637,22.20490317
+Europe,2018-06-26,2018,June,1,,1,Slovenia,"Harsh environmental conditions / lack of adequate shelter, food, water",46.151241,14.995463
+Europe,2018-06-27,2018,June,3,1,2,Greece,Vehicle accident / death linked to hazardous transport,40.87845148,25.6974941
+Europe,2018-07-05,2018,July,1,,1,Bosnia and Herzegovina,Drowning,44.80935968,15.87442244
+Europe,2018-07-20,2018,July,2,,,Greece,Vehicle accident / death linked to hazardous transport,40.8710918,26.04773382
+Europe,2018-07-23,2018,July,1,,1,North Macedonia,Violence,41.076758,22.23965977
+Europe,2018-07-29,2018,July,1,,1,Greece,Drowning,40.91451136,26.26050967
+Europe,2018-08-01,2018,August,2,,,Serbia,Violence,44.9744497,19.92084226
+Europe,2018-08-13,2018,August,2,,2,Croatia,Accidental death,45.153628,15.022501
+Europe,2018-08-18,2018,August,,,1,Belgium,Vehicle accident / death linked to hazardous transport,51.1784629,3.1238834
+Europe,2018-09-09,2018,September,1,,1,Belgium,Vehicle accident / death linked to hazardous transport,51.14291211,2.866106904
+Europe,2018-09-12,2018,September,1,,1,Belgium,Violence,50.96681141,3.850359245
+Europe,2018-09-23,2018,September,1,,1,France,Drowning,50.97099851,1.850203958
+Europe,2018-10-03,2018,October,1,,,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",41.74359982,26.06331147
+Europe,2018-10-10,2018,October,3,3,,Greece,Violence,41.33991661,26.51932647
+Europe,2018-10-13,2018,October,11,,,Greece,Vehicle accident / death linked to hazardous transport,40.94603547,24.43226374
+Europe,2018-10-25,2018,October,1,1,,Greece,Drowning,41.50770485,26.59802824
+Europe,2018-10-25,2018,October,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.8806112,26.045885
+Europe,2018-11-01,2018,November,1,,2,Bosnia and Herzegovina,Drowning,44.5226623,19.15257251
+Europe,2018-11-05,2018,November,1,,1,Greece,Vehicle accident / death linked to hazardous transport,39.48863,20.280311
+Europe,2018-11-10,2018,November,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.73995457,23.01685516
+Europe,2018-11-12,2018,November,1,1,,Greece,Vehicle accident / death linked to hazardous transport,40.7068125,23.1915625
+Europe,2018-11-14,2018,November,1,,1,Serbia,Sickness / lack of access to adequate healthcare,44.765773,20.467632
+Europe,2018-11-18,2018,November,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,51.09548781,1.120740942
+Europe,2018-11-27,2018,November,4,,4,Greece,Vehicle accident / death linked to hazardous transport,41.051762,25.4757
+Europe,2018-11-27,2018,November,,,1,Slovenia,Drowning,45.565971,14.234048
+Europe,2018-11-28,2018,November,1,,,Greece,Vehicle accident / death linked to hazardous transport,40.954982,24.386152
+Europe,2018-11-30,2018,November,1,,1,Croatia,Drowning,45.408498,15.391822
+Europe,2018-12-01,2018,December,1,,1,Croatia,"Harsh environmental conditions / lack of adequate shelter, food, water",45.08165567,19.19653095
+Europe,2018-12-13,2018,December,3,,3,Greece,Vehicle accident / death linked to hazardous transport,40.989655,24.630244
+Europe,2018-12-19,2018,December,1,,1,Serbia,Vehicle accident / death linked to hazardous transport,45.12186907,19.21323682
+Europe,2018-12-25,2018,December,1,,,Italy,Vehicle accident / death linked to hazardous transport,43.60990251,13.45659002
+Europe,2018-03-17,2018,March,1,,1,France,Violence,51.0207,1.836339
+Europe,2018-11-18,2018,November,1,,1,Bosnia and Herzegovina,Drowning,44.56305,19.04305
+Europe,2019-01-11,2019,January,1,,,France,Vehicle accident / death linked to hazardous transport,49.23256756,-0.290652339
+Europe,2019-02-01,2019,February,,,,Greece,Drowning,40.9433595,26.34670511
+Europe,2019-02-03,2019,February,1,,1,Bosnia and Herzegovina,Vehicle accident / death linked to hazardous transport,45.1838373,15.8065454
+Europe,2019-02-05,2019,February,1,,1,Bosnia and Herzegovina,Accidental death,43.8453737,18.3691935
+Europe,2019-02-07,2019,February,1,,1,France,"Harsh environmental conditions / lack of adequate shelter, food, water",44.92068317,6.673599624
+Europe,2019-02-08,2019,February,1,,,Croatia,"Harsh environmental conditions / lack of adequate shelter, food, water",45.4405071,14.1943098
+Europe,2019-02-24,2019,February,2,,,Croatia,Drowning,45.25895976,15.40639371
+Europe,2019-03-08,2019,March,1,,1,Serbia,Vehicle accident / death linked to hazardous transport,45.1224366,19.2209294
+Europe,2019-03-08,2019,March,1,,1,France,Vehicle accident / death linked to hazardous transport,50.97162284,1.858666926
+Europe,2019-03-10,2019,March,1,,,Bosnia and Herzegovina,Drowning,44.88748235,19.3610605
+Europe,2019-03-24,2019,March,1,,1,Greece,Drowning,40.88687112,26.24946461
+Europe,2019-03-29,2019,March,1,,,Greece,Drowning,40.88096634,26.22184998
+Europe,2019-03-31,2019,March,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.42000318,22.22212315
+Europe,2019-03-31,2019,March,1,,,Croatia,Accidental death,44.9837039,15.4764107
+Europe,2019-12-19,2019,December,1,,1,Belgium,Vehicle accident / death linked to hazardous transport,50.59763847,3.445888463
+Europe,2019-05-01,2019,May,1,,1,Croatia,Drowning,45.61382261,15.3076545
+Europe,2019-05-10,2019,May,3,,3,Bosnia and Herzegovina,Accidental death,44.81181262,15.87940803
+Europe,2019-05-12,2019,May,1,,1,Greece,Drowning,41.32726193,26.50992324
+Europe,2019-05-20,2019,May,1,,1,France,Vehicle accident / death linked to hazardous transport,50.9329529,2.0014273
+Europe,2019-05-21,2019,May,4,,3,Serbia,Vehicle accident / death linked to hazardous transport,45.2419366,19.7159502
+Europe,2019-06-12,2019,June,1,,1,Slovenia,Drowning,45.42857042,15.2272114
+Europe,2019-06-12,2019,June,1,,1,Bosnia and Herzegovina,Drowning,44.90591335,15.95655892
+Europe,2019-06-17,2019,June,1,,,Slovenia,Drowning,45.44580757,15.12959089
+Europe,2019-06-21,2019,June,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.4219133,22.2548969
+Europe,2019-06-30,2019,June,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,51.46378426,-0.157933543
+Europe,2019-07-06,2019,July,1,,1,France,Drowning,51.05190084,2.399199796
+Europe,2019-07-06,2019,July,1,,1,Netherlands,Vehicle accident / death linked to hazardous transport,51.70884217,4.396572521
+Europe,2019-07-20,2019,July,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.6400629,22.9444191
+Europe,2019-07-28,2019,July,1,,1,Greece,Mixed or unknown,40.84000224,26.2156557
+Europe,2019-07-31,2019,July,1,,1,Croatia,Violence,45.18865938,15.7926599
+Europe,2019-08-01,2019,August,1,,1,Bosnia and Herzegovina,Vehicle accident / death linked to hazardous transport,44.81953271,15.88667563
+Europe,2019-08-02,2019,August,4,,4,Finland,"Harsh environmental conditions / lack of adequate shelter, food, water",62.54434,31.00759
+Europe,2019-08-02,2019,August,2,,2,Russian Federation,Mixed or unknown,54.071498,42.733796
+Europe,2019-08-09,2019,August,1,1,,United Kingdom of Great Britain and Northern Ireland,Drowning,50.98581332,1.263302548
+Europe,2019-08-20,2019,August,,,,Bosnia and Herzegovina,Drowning,44.52142231,19.15652318
+Europe,2019-08-23,2019,August,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.50266121,22.09088988
+Europe,2019-08-25,2019,August,1,1,,Croatia,Vehicle accident / death linked to hazardous transport,45.48202952,16.00400117
+Europe,2019-08-26,2019,August,6,,6,Greece,Vehicle accident / death linked to hazardous transport,40.8627948,26.0336872
+Europe,2019-09-07,2019,September,1,,1,Italy,Mixed or unknown,45.07940859,6.700213388
+Europe,2019-09-12,2019,September,1,,,Greece,Vehicle accident / death linked to hazardous transport,41.09486694,25.40600506
+Europe,2019-09-19,2019,September,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.57984027,21.94525108
+Europe,2019-09-30,2019,September,1,,1,Greece,Vehicle accident / death linked to hazardous transport,39.5245731,20.257347
+Europe,2019-09-30,2019,September,1,,1,Bosnia and Herzegovina,Drowning,45.04865428,15.75344281
+Europe,2019-10-01,2019,October,2,,2,Serbia,Drowning,45.15875231,19.33973737
+Europe,2019-10-05,2019,October,1,,1,Bosnia and Herzegovina,Violence,42.87054142,18.44293253
+Europe,2019-10-09,2019,October,1,,1,Bosnia and Herzegovina,Mixed or unknown,44.98329064,15.94582847
+Europe,2019-10-09,2019,October,3,,1,Greece,Vehicle accident / death linked to hazardous transport,40.74076938,23.25637197
+Europe,2019-10-12,2019,October,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.1444831,22.5056571
+Europe,2019-10-14,2019,October,2,,2,France,Drowning,50.52441978,1.556037456
+Europe,2019-10-23,2019,October,39,8,31,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,51.47838536,0.268362366
+Europe,2019-10-31,2019,October,2,,2,Slovenia,Drowning,45.43048387,15.22826366
+Europe,2019-11-03,2019,November,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.6919312,22.9450888
+Europe,2019-11-07,2019,November,1,,1,Slovenia,"Harsh environmental conditions / lack of adequate shelter, food, water",45.5717042,14.244041
+Europe,2019-11-11,2019,November,,,,Serbia,Drowning,45.66971,18.96716
+Europe,2019-11-16,2019,November,1,,1,Greece,Vehicle accident / death linked to hazardous transport,41.1951211,26.2991431
+Europe,2019-11-23,2019,November,1,,1,Greece,Mixed or unknown,41.2443761,26.1359431
+Europe,2019-11-28,2019,November,2,,,Slovenia,Vehicle accident / death linked to hazardous transport,45.9670344,14.298533
+Europe,2019-12-08,2019,December,6,2,4,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.3533334,26.197478
+Europe,2019-12-11,2019,December,1,,1,Serbia,Vehicle accident / death linked to hazardous transport,45.13940647,19.17955901
+Europe,2019-12-18,2019,December,1,,1,Italy,Drowning,45.8814923,13.49434303
+Europe,2019-12-22,2019,December,1,1,,Greece,Mixed or unknown,40.90681744,25.84011695
+Europe,2019-12-23,2019,December,2,3,3,Serbia,Drowning,45.49221186,19.09347114
+Europe,2019-12-28,2019,December,5,,,Greece,Drowning,40.91045947,26.2569495
+Europe,2019-12-31,2019,December,1,,,Bosnia and Herzegovina,Drowning,44.21094544,19.02355859
+Europe,2019-12-31,2019,December,3,,,Bosnia and Herzegovina,Vehicle accident / death linked to hazardous transport,44.1639602,19.19946137
+Europe,2019-12-31,2019,December,2,,,Bosnia and Herzegovina,Accidental death,44.16220878,19.20495453
+Europe,2019-08-18,2019,August,1,,1,Belgium,Drowning,51.54548,2.92978
+Europe,2019-11-01,2019,November,1,,1,France,Vehicle accident / death linked to hazardous transport,50.963496,1.8616
+Europe,2019-11-29,2019,November,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,52.351268,-1.153393
+Europe,2019-11-16,2019,November,1,,,Bosnia and Herzegovina,Violence,43.896854,18.159689
+Europe,2019-11-11,2019,November,,,,Serbia,Drowning,45.689771,18.931527
+Europe,2019-09-01,2019,September,1,,1,Bosnia and Herzegovina,Sickness / lack of access to adequate healthcare,44.809761,15.856868
+Europe,2019-07-16,2019,July,1,,1,Bosnia and Herzegovina,Drowning,44.848372,15.850169
+Europe,2019-07-04,2019,July,1,,1,Bosnia and Herzegovina,Drowning,44.531236,19.173107
+Europe,2019-12-16,2019,December,1,,1,Croatia,Mixed or unknown,45.769788,18.707236
+Europe,2020-01-01,2020,January,1,,1,Slovenia,Accidental death,45.59174847,13.85420616
+Europe,2020-01-07,2020,January,1,,1,France,Vehicle accident / death linked to hazardous transport,49.0096906,2.5479245
+Europe,2020-01-18,2020,January,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.69692011,22.808082
+Europe,2020-01-23,2020,January,1,,,Greece,Vehicle accident / death linked to hazardous transport,40.9432268,24.37542379
+Europe,2020-02-10,2020,February,1,,1,Greece,Mixed or unknown,41.43273273,26.60953256
+Europe,2020-02-17,2020,February,1,,1,North Macedonia,"Harsh environmental conditions / lack of adequate shelter, food, water",42.0069115,20.9715269
+Europe,2020-02-22,2020,February,2,,,Albania,Vehicle accident / death linked to hazardous transport,40.86336836,20.18572464
+Europe,2020-02-28,2020,February,3,,3,Greece,Vehicle accident / death linked to hazardous transport,40.6653831,23.5252319
+Europe,2020-03-08,2020,March,1,,,Greece,Drowning,40.90462096,26.25597245
+Europe,2020-03-09,2020,March,1,,1,France,Vehicle accident / death linked to hazardous transport,49.1193089,6.1757156
+Europe,2020-03-12,2020,March,1,,1,Portugal,Violence,38.7755936,-9.1353667
+Europe,2020-04-17,2020,April,8,,8,Romania,Drowning,44.61774203,22.6197371
+Europe,2020-05-14,2020,May,1,,1,Bosnia and Herzegovina,Vehicle accident / death linked to hazardous transport,45.1840797,15.8068421
+Europe,2020-05-25,2020,May,1,,1,France,Mixed or unknown,50.966269,1.862349
+Europe,2020-05-28,2020,May,3,,2,Bosnia and Herzegovina,Violence,45.04012089,15.76050001
+Europe,2020-05-31,2020,May,1,,1,Bosnia and Herzegovina,Drowning,44.5330681,19.1716022
+Europe,2020-06-06,2020,June,1,,1,Croatia,Drowning,45.44549707,15.13191909
+Europe,2020-06-09,2020,June,2,,,Croatia,Drowning,45.29463019,15.39582609
+Europe,2020-06-11,2020,June,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.6489701,21.8665468
+Europe,2020-06-19,2020,June,,,,Bosnia and Herzegovina,Drowning,44.77501142,19.33954231
+Europe,2020-06-19,2020,June,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.95835207,24.46917093
+Europe,2020-06-23,2020,June,1,,1,Bosnia and Herzegovina,Sickness / lack of access to adequate healthcare,44.5366041,18.6924196
+Europe,2020-07-02,2020,July,1,,1,Bosnia and Herzegovina,Violence,44.56280552,16.03335474
+Europe,2020-07-10,2020,July,1,,1,Albania,Drowning,41.313922,19.455799
+Europe,2020-07-12,2020,July,1,,1,North Macedonia,Mixed or unknown,42.1322895,21.7256936
+Europe,2020-07-19,2020,July,1,,1,Bosnia and Herzegovina,Mixed or unknown,42.8252156,18.439474
+Europe,2020-08-05,2020,August,7,,,Greece,Vehicle accident / death linked to hazardous transport,40.8457193,25.873962
+Europe,2020-08-07,2020,August,2,,2,Spain,Drowning,39.4480851,-0.3169267
+Europe,2020-08-09,2020,August,1,,1,Serbia,Drowning,46.14368602,20.06234269
+Europe,2020-08-16,2020,August,2,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.6264318,22.4425008
+Europe,2020-08-17,2020,August,2,,2,Bosnia and Herzegovina,Drowning,44.0157498,19.2401933
+Europe,2020-08-19,2020,August,1,,1,France,Drowning,50.946696,1.756665
+Europe,2020-08-21,2020,August,1,,1,Greece,Vehicle accident / death linked to hazardous transport,41.3328276,26.49998595
+Europe,2020-08-23,2020,August,2,,1,Serbia,Drowning,46.15052599,20.083331
+Europe,2020-09-04,2020,September,1,,1,Italy,Vehicle accident / death linked to hazardous transport,37.2558606,13.6635891
+Europe,2020-09-27,2020,September,1,,1,Bosnia and Herzegovina,Drowning,44.48231162,19.13170803
+Europe,2020-09-30,2020,September,2,,,Bosnia and Herzegovina,Violence,44.8119628,15.8685645
+Europe,2020-10-07,2020,October,2,,2,Bosnia and Herzegovina,Vehicle accident / death linked to hazardous transport,45.0810243,16.4056414
+Europe,2020-10-08,2020,October,1,,1,Greece,Vehicle accident / death linked to hazardous transport,41.1295126,24.8877191
+Europe,2020-10-18,2020,October,1,,1,France,Drowning,50.946696,1.756665
+Europe,2020-10-18,2020,October,1,,1,Italy,Mixed or unknown,43.7912366,7.6075864
+Europe,2020-10-24,2020,October,1,,,France,Sickness / lack of access to adequate healthcare,51.013547,2.302577
+Europe,2020-10-27,2020,October,4,2,5,France,Drowning,51.17492143,2.09319171
+Europe,2020-11-03,2020,November,2,,1,Bosnia and Herzegovina,Drowning,44.44769325,19.14711148
+Europe,2020-11-05,2020,November,1,,,Bosnia and Herzegovina,Violence,43.858537,18.3537423
+Europe,2020-11-19,2020,November,1,,1,France,Vehicle accident / death linked to hazardous transport,50.93852055,1.73909351
+Europe,2020-12-04,2020,December,1,,1,Russian Federation,Violence,50.32965853,36.27828529
+Europe,2020-12-17,2020,December,1,,1,Serbia,Vehicle accident / death linked to hazardous transport,45.147311,19.16444
+Europe,2020-09-24,2020,September,1,,1,Italy,Vehicle accident / death linked to hazardous transport,41.87194,12.56738
+Europe,2020-08-31,2020,August,1,,1,Bosnia and Herzegovina,Violence,43.859119,18.300213
+Europe,2020-07-24,2020,July,1,,1,Bosnia and Herzegovina,Mixed or unknown,43.957351,18.238565
+Europe,2020-03-16,2020,March,1,,1,Bosnia and Herzegovina,Vehicle accident / death linked to hazardous transport,43.767444,18.293684
+Europe,2021-01-16,2021,January,1,,,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.63564055,26.4825442
+Europe,2021-01-29,2021,January,1,,,Greece,Vehicle accident / death linked to hazardous transport,40.3197723,21.4275888
+Europe,2021-02-14,2021,February,1,,1,Bosnia and Herzegovina,Violence,44.6145699,17.9877428
+Europe,2021-02-15,2021,February,1,,1,Croatia,Drowning,45.22064907,16.54942905
+Europe,2021-03-04,2021,March,1,,1,Croatia,Accidental death,45.032077,15.3995488
+Europe,2021-03-02,2021,March,1,,,Bosnia and Herzegovina,Vehicle accident / death linked to hazardous transport,43.7384169,18.0261821
+Europe,2021-03-03,2021,March,,,1,France,Drowning,50.9744772,1.874738404
+Europe,2021-03-11,2021,March,,,1,Bulgaria,Drowning,43.00343998,22.83630671
+Europe,2021-01-22,2021,January,1,,1,France,Vehicle accident / death linked to hazardous transport,50.5522319,2.370908
+Europe,2021-02-04,2021,February,1,,1,France,Vehicle accident / death linked to hazardous transport,50.334773,3.440537
+Europe,2021-02-01,2021,February,1,,,France,Drowning,50.9669534,1.8710906
+Europe,2021-03-22,2021,March,4,,4,Croatia,Vehicle accident / death linked to hazardous transport,45.24958796,17.17982607
+Europe,2021-04-19,2021,April,1,,1,Netherlands,Vehicle accident / death linked to hazardous transport,52.307985,4.753107
+Europe,2021-04-18,2021,April,1,,1,Spain,Violence,43.34150604,-1.776485694
+Europe,2021-05-07,2021,May,1,,1,Greece,Drowning,41.256447,26.336691
+Europe,2021-06-07,2021,June,1,,,Bosnia and Herzegovina,Violence,44.82494358,15.83615663
+Europe,2021-05-22,2021,May,1,,1,Spain,Drowning,43.34206817,-1.775902345
+Europe,2021-06-30,2021,June,2,,2,Slovenia,Drowning,45.526681,14.920106
+Europe,2021-07-23,2021,July,1,,1,Bosnia and Herzegovina,Mixed or unknown,44.356577,16.376229
+Europe,2021-06-29,2021,June,1,,1,Bosnia and Herzegovina,Drowning,45.03109,16.35569
+Europe,2021-06-15,2021,June,1,,1,Bosnia and Herzegovina,Drowning,44.68659195,16.07802428
+Europe,2021-08-08,2021,August,1,,1,Spain,Drowning,43.342171,-1.771777
+Europe,2021-08-12,2021,August,1,,1,France,Sickness / lack of access to adequate healthcare,51.10719891,2.006317652
+Europe,2021-08-18,2021,August,1,,1,United Kingdom of Great Britain and Northern Ireland,Accidental death,53.3853869,-1.461051509
+Europe,2021-08-04,2021,August,1,,1,Belarus,Violence,54.26406629,25.35429945
+Europe,2021-08-25,2021,August,1,,1,Serbia,Violence,46.105723,19.599011
+Europe,2021-09-02,2021,September,2,,2,Poland,Accidental death,51.96406396,21.01384333
+Europe,2021-09-17,2021,September,1,,1,Slovenia,Vehicle accident / death linked to hazardous transport,46.4125556,16.01967708
+Europe,2021-09-19,2021,September,1,,1,Poland,Sickness / lack of access to adequate healthcare,53.510074,23.659591
+Europe,2021-09-19,2021,September,1,1,,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",53.83423019,23.55305731
+Europe,2021-08-29,2021,August,1,,1,Italy,Vehicle accident / death linked to hazardous transport,43.79455788,7.587981798
+Europe,2021-09-23,2021,September,1,,1,Poland,Sickness / lack of access to adequate healthcare,53.67257467,23.4949234
+Europe,2021-09-28,2021,September,1,,1,France,Vehicle accident / death linked to hazardous transport,50.953385,1.944394
+Europe,2021-09-28,2021,September,1,,1,Serbia,Accidental death,46.1055958,20.261083
+Europe,2021-09-29,2021,September,1,,1,Bosnia and Herzegovina,Vehicle accident / death linked to hazardous transport,43.83854273,18.25894372
+Europe,2021-09-10,2021,September,1,,1,Bosnia and Herzegovina,Vehicle accident / death linked to hazardous transport,43.87782191,18.31320921
+Europe,2021-03-10,2021,March,3,,3,Greece,Drowning,41.659628,26.485935
+Europe,2021-09-08,2021,September,,,1,Greece,Violence,41.287468,26.463655
+Europe,2021-10-12,2021,October,3,1,3,France,Vehicle accident / death linked to hazardous transport,43.38111137,-1.667733057
+Europe,2021-10-05,2021,October,1,,1,Belarus,Mixed or unknown,53.90184923,24.57575187
+Europe,2021-10-13,2021,October,1,,1,Poland,Mixed or unknown,53.437805,23.695697
+Europe,2021-10-19,2021,October,2,,2,Austria,Vehicle accident / death linked to hazardous transport,47.770183,16.618461
+Europe,2021-10-22,2021,October,1,,1,Poland,Mixed or unknown,53.57723,23.619294
+Europe,2021-09-23,2021,September,1,,1,Belarus,Sickness / lack of access to adequate healthcare,53.543999,23.676519
+Europe,2021-10-15,2021,October,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.653065,22.838376
+Europe,2021-10-23,2021,October,2,,1,North Macedonia,Mixed or unknown,41.302883,22.438162
+Europe,2021-10-16,2021,October,1,,,North Macedonia,Mixed or unknown,41.365818,22.249416
+Europe,2021-09-19,2021,September,1,,1,North Macedonia,Mixed or unknown,42.210631,21.720455
+Europe,2021-10-25,2021,October,,,,United Kingdom of Great Britain and Northern Ireland,Drowning,51.886299,1.54785
+Europe,2021-10-29,2021,October,1,,1,Belarus,Sickness / lack of access to adequate healthcare,52.37118772,23.25959509
+Europe,2021-10-20,2021,October,1,,1,France,Vehicle accident / death linked to hazardous transport,50.954019,1.911018
+Europe,2021-11-03,2021,November,1,,1,France,Drowning,51.097259,2.06455
+Europe,2021-11-04,2021,November,1,,1,France,Mixed or unknown,50.888161,1.660781
+Europe,2021-11-04,2021,November,1,,,France,Vehicle accident / death linked to hazardous transport,50.945095,1.895409
+Europe,2021-11-11,2021,November,1,,1,France,Drowning,51.02534458,1.550376163
+Europe,2021-11-06,2021,November,1,,1,Italy,Accidental death,43.78612555,7.529977308
+Europe,2021-11-13,2021,November,3,,3,Serbia,Vehicle accident / death linked to hazardous transport,43.17727757,22.57856948
+Europe,2021-11-10,2021,November,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",53.52049107,23.6783989
+Europe,2021-11-13,2021,November,1,,1,Poland,"Harsh environmental conditions / lack of adequate shelter, food, water",52.51474331,23.39347166
+Europe,2021-10-19,2021,October,1,,1,Poland,Drowning,52.19667601,23.37035207
+Europe,2021-11-18,2021,November,1,,1,Poland,Sickness / lack of access to adequate healthcare,52.75983001,23.92681273
+Europe,2021-11-08,2021,November,1,1,,Belarus,Mixed or unknown,53.66069218,23.63893303
+Europe,2021-11-24,2021,November,27,7,18,France,Drowning,51.035818,1.91888
+Europe,2021-11-20,2021,November,1,,1,Spain,Drowning,43.295348,-1.729753755
+Europe,2021-11-28,2021,November,1,,1,Serbia,Vehicle accident / death linked to hazardous transport,45.730498,19.078019
+Europe,2021-11-27,2021,November,1,,1,Serbia,Violence,45.127904,19.195741
+Europe,2021-11-27,2021,November,1,,1,Belarus,Mixed or unknown,55.338248,26.637025
+Europe,2021-11-28,2021,November,1,,1,Belarus,Violence,53.897747,24.439655
+Europe,2021-11-25,2021,November,1,,1,Italy,Violence,43.805909,7.593366
+Europe,2021-12-03,2021,December,1,1,,Poland,Sickness / lack of access to adequate healthcare,52.74622975,23.61071211
+Europe,2021-11-23,2021,November,1,,1,Germany,Mixed or unknown,52.01261075,14.72493172
+Europe,2021-10-29,2021,October,1,,1,Germany,Mixed or unknown,51.20999235,14.93870326
+Europe,2021-12-06,2021,December,1,,1,Slovenia,"Harsh environmental conditions / lack of adequate shelter, food, water",45.45970856,13.64122156
+Europe,2021-12-08,2021,December,1,,1,Poland,Mixed or unknown,52.85481245,23.86814777
+Europe,2021-12-01,2021,December,1,1,,Croatia,Drowning,45.23274832,15.54012814
+Europe,2021-12-09,2021,December,,1,,Croatia,Drowning,45.44366725,13.6772452
+Europe,2021-12-13,2021,December,7,,,Hungary,Vehicle accident / death linked to hazardous transport,46.236862,19.871051
+Europe,2021-12-19,2021,December,1,,,Greece,Vehicle accident / death linked to hazardous transport,40.96188,24.402181
+Europe,2021-12-10,2021,December,1,,,France,Drowning,50.96776759,1.858168536
+Europe,2021-12-18,2021,December,1,,,France,Drowning,50.9887958,1.969876921
+Europe,2021-09-19,2021,September,1,,1,Poland,Mixed or unknown,53.1255268,23.89113831
+Europe,2021-09-19,2021,September,1,,,Poland,"Harsh environmental conditions / lack of adequate shelter, food, water",53.1255268,23.89113831
+Europe,2021-12-20,2021,December,1,,1,France,Vehicle accident / death linked to hazardous transport,50.943662,1.939685
+Europe,2021-10-31,2021,October,1,,1,Belarus,Sickness / lack of access to adequate healthcare,53.90854342,27.54825981
+Europe,2021-10-20,2021,October,1,,1,Poland,Vehicle accident / death linked to hazardous transport,53.11681087,23.70831182
+Europe,2021-04-17,2021,April,1,,1,Bosnia and Herzegovina,Drowning,44.807091,15.926243
+Europe,2021-06-13,2021,June,1,,1,Bosnia and Herzegovina,Drowning,44.822678,15.902896
+Europe,2022-01-10,2022,January,1,,,Bosnia and Herzegovina,Vehicle accident / death linked to hazardous transport,43.829356,18.214479
+Europe,2022-01-14,2022,January,1,,1,France,Drowning,50.479367,1.427168
+Europe,2022-01-12,2022,January,2,1,1,Greece,Drowning,40.882262,23.523767
+Europe,2022-01-25,2022,January,1,,1,France,Vehicle accident / death linked to hazardous transport,50.96381,1.834078
+Europe,2022-02-01,2022,February,1,,1,Italy,Vehicle accident / death linked to hazardous transport,43.792483,7.581905
+Europe,2022-01-02,2022,January,1,,1,France,"Harsh environmental conditions / lack of adequate shelter, food, water",45.190299,6.628727
+Europe,2022-01-26,2022,January,1,,1,Italy,Vehicle accident / death linked to hazardous transport,45.057168,6.862633
+Europe,2022-01-25,2022,January,2,,2,North Macedonia,Vehicle accident / death linked to hazardous transport,42.229889,21.69801
+Europe,2022-02-14,2022,February,1,,,Croatia,Vehicle accident / death linked to hazardous transport,45.341107,14.675023
+Europe,2022-02-19,2022,February,1,,1,Greece,Vehicle accident / death linked to hazardous transport,38.221955,21.718924
+Europe,2022-02-27,2022,February,1,,1,Republic of Moldova,Sickness / lack of access to adequate healthcare,46.412087,30.125987
+Europe,2022-02-28,2022,February,1,,1,Ukraine,Violence,49.78505,29.370763
+Europe,2022-03-07,2022,March,1,,1,Serbia,Sickness / lack of access to adequate healthcare,44.812131,20.253809
+Europe,2022-01-15,2022,January,1,,1,France,Vehicle accident / death linked to hazardous transport,50.940136,1.943383
+Europe,2022-02-28,2022,February,1,,1,France,Vehicle accident / death linked to hazardous transport,50.946308,1.922209
+Europe,2022-03-05,2022,March,1,1,,Hungary,Sickness / lack of access to adequate healthcare,48.208511,22.257105
+Europe,2022-03-18,2022,March,1,,1,North Macedonia,Mixed or unknown,42.232332,21.664362
+Europe,2022-03-13,2022,March,1,1,,Italy,Vehicle accident / death linked to hazardous transport,44.364491,11.782781
+Europe,2022-03-23,2022,March,1,1,,Spain,Sickness / lack of access to adequate healthcare,41.647341,1.139247
+Europe,2022-03-10,2022,March,2,2,1,Ukraine,Drowning,50.960538,30.525102
+Europe,2022-03-12,2022,March,1,,,Slovenia,Vehicle accident / death linked to hazardous transport,46.332589,15.432728
+Europe,2022-03-31,2022,March,1,,1,Spain,Drowning,43.248732,-1.668492
+Europe,2022-04-02,2022,April,2,,,Italy,Vehicle accident / death linked to hazardous transport,43.798228,7.690881
+Europe,2022-04-03,2022,April,5,,3,Croatia,"Harsh environmental conditions / lack of adequate shelter, food, water",45.422594,15.169327
+Europe,2022-04-05,2022,April,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.956356,22.627708
+Europe,2022-04-05,2022,April,2,,2,Bulgaria,Vehicle accident / death linked to hazardous transport,42.063288,27.650172
+Europe,2022-04-06,2022,April,1,,1,Ukraine,"Harsh environmental conditions / lack of adequate shelter, food, water",47.924679,24.32783
+Europe,2022-04-07,2022,April,1,1,,Spain,Vehicle accident / death linked to hazardous transport,39.444317,-0.376158
+Europe,2022-04-16,2022,April,2,,2,Croatia,Drowning,45.301097,15.39508
+Europe,2022-04-17,2022,April,1,1,,Greece,Violence,41.199919,26.318703
+Europe,2022-04-03,2022,April,1,,1,Spain,Accidental death,43.250809,-2.969875
+Europe,2022-05-01,2022,May,1,,,Bulgaria,Vehicle accident / death linked to hazardous transport,42.664161,26.33257
+Europe,2022-05-05,2022,May,1,,2,Ukraine,Drowning,47.986501,23.673515
+Europe,2022-04-18,2022,April,,,1,Spain,Accidental death,43.3502,-1.7859
+Europe,2022-05-11,2022,May,1,,,France,Violence,50.940648,1.941569
+Europe,2022-04-10,2022,April,,,1,Greece,Violence,41.65826,26.480587
+Europe,2022-05-29,2022,May,1,,1,France,Vehicle accident / death linked to hazardous transport,50.942869,1.886607
+Europe,2022-05-17,2022,May,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",53.653516,23.627685
+Europe,2022-06-04,2022,June,2,,2,Greece,Vehicle accident / death linked to hazardous transport,41.068458,24.751579
+Europe,2022-06-12,2022,June,1,,,Greece,Vehicle accident / death linked to hazardous transport,41.023077,25.523696
+Europe,2022-06-16,2022,June,1,,1,France,Violence,43.676173,7.205781
+Europe,2022-03-28,2022,March,1,,,Croatia,Drowning,45.446853,15.121324
+Europe,2022-05-24,2022,May,1,,1,Slovenia,Drowning,45.441921,15.232524
+Europe,2022-06-18,2022,June,1,,1,Spain,Drowning,43.260363,-1.678618
+Europe,2022-06-29,2022,June,2,,,North Macedonia,Vehicle accident / death linked to hazardous transport,41.301464,22.428034
+Europe,2022-07-02,2022,July,1,,,Serbia,Violence,46.172868,19.694719
+Europe,2022-06-25,2022,June,1,,1,Slovenia,Drowning,45.432146,15.188587
+Europe,2022-06-23,2022,June,1,,,Greece,Mixed or unknown,40.928879,26.1171
+Europe,2022-08-05,2022,August,3,,,Hungary,Vehicle accident / death linked to hazardous transport,46.609731,19.466796
+Europe,2022-07-21,2022,July,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.862747,25.89885
+Europe,2022-08-11,2022,August,3,,3,Greece,Accidental death,41.134038,24.137908
+Europe,2022-08-11,2022,August,1,,1,Albania,Sickness / lack of access to adequate healthcare,42.484341,19.919179
+Europe,2022-08-13,2022,August,3,1,2,Austria,Vehicle accident / death linked to hazardous transport,48.071631,17.070448
+Europe,2022-08-04,2022,August,1,,1,Greece,Violence,41.420603,26.627889
+Europe,2022-07-27,2022,July,3,,,Greece,Mixed or unknown,41.342073,26.530688
+Europe,2022-08-07,2022,August,1,1,,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.315325,26.466658
+Europe,2022-08-09,2022,August,1,,1,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.320675,26.468718
+Europe,2022-08-12,2022,August,1,,1,Greece,Sickness / lack of access to adequate healthcare,41.320675,26.468718
+Europe,2022-08-19,2022,August,1,,1,Serbia,Sickness / lack of access to adequate healthcare,42.551662,21.900739
+Europe,2022-08-21,2022,August,14,,,Russian Federation,Vehicle accident / death linked to hazardous transport,53.129278,47.413722
+Europe,2022-08-11,2022,August,2,,,Bulgaria,Mixed or unknown,42.06719,27.160306
+Europe,2022-08-13,2022,August,1,,1,Türkiye,Drowning,41.288319,26.464278
+Europe,2022-08-11,2022,August,1,,1,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.13261,25.969797
+Europe,2022-08-24,2022,August,1,,,Italy,"Harsh environmental conditions / lack of adequate shelter, food, water",45.444944,9.557405
+Europe,2022-09-01,2022,September,4,,,Hungary,Vehicle accident / death linked to hazardous transport,47.584398,17.030619
+Europe,2022-06-16,2022,June,2,,2,Greece,Drowning,41.420306,26.62732
+Europe,2022-07-07,2022,July,2,,1,Greece,Violence,41.670849,26.480625
+Europe,2022-07-08,2022,July,1,,1,Greece,Drowning,41.339151,26.618384
+Europe,2022-09-12,2022,September,1,,1,Greece,Mixed or unknown,41.357909,26.312662
+Europe,2022-09-10,2022,September,1,,1,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.191902,26.22267
+Europe,2022-08-25,2022,August,1,,1,Slovenia,Mixed or unknown,46.396665,15.583907
+Europe,2022-09-15,2022,September,1,,1,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.097598,26.129727
+Europe,2022-09-17,2022,September,1,,1,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",42.017571,26.779601
+Europe,2022-09-08,2022,September,1,,1,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",41.982768,26.719845
+Europe,2022-08-28,2022,August,1,,1,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.125695,26.139994
+Europe,2022-08-09,2022,August,1,,1,Greece,"Harsh environmental conditions / lack of adequate shelter, food, water",41.049485,26.072464
+Europe,2022-07-29,2022,July,1,,1,North Macedonia,Mixed or unknown,41.309151,22.453188
+Europe,2022-08-25,2022,August,1,,1,Slovenia,Mixed or unknown,46.384034,15.580949
+Europe,2022-10-02,2022,October,1,,,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",53.9006,27.559
+Europe,2022-03-25,2022,March,1,,1,France,Accidental death,50.36343,3.517163
+Europe,2022-10-06,2022,October,2,,1,Serbia,Vehicle accident / death linked to hazardous transport,43.059726,22.688274
+Europe,2022-10-27,2022,October,1,,1,Germany,"Harsh environmental conditions / lack of adequate shelter, food, water",50.037719,8.561562
+Europe,2022-11-07,2022,November,1,,,Bosnia and Herzegovina,Mixed or unknown,45.062605,17.808323
+Europe,2022-11-19,2022,November,1,,,Belarus,Mixed or unknown,53.376267,23.752236
+Europe,2022-11-21,2022,November,1,,1,Belarus,Mixed or unknown,53.7098,27.9534
+Europe,2022-11-23,2022,November,1,,1,Belarus,Mixed or unknown,52.835444,23.939004
+Europe,2022-12-10,2022,December,1,,1,Italy,"Harsh environmental conditions / lack of adequate shelter, food, water",46.5073,11.369182
+Europe,2022-11-19,2022,November,1,,1,United Kingdom of Great Britain and Northern Ireland,Sickness / lack of access to adequate healthcare,51.346275,1.369421
+Europe,2022-12-14,2022,December,4,,,United Kingdom of Great Britain and Northern Ireland,Drowning,50.937357,1.337917
+Europe,2022-12-19,2022,December,1,,,Latvia,"Harsh environmental conditions / lack of adequate shelter, food, water",56.507839,27.342859
+Europe,2022-12-05,2022,December,1,,1,United Kingdom of Great Britain and Northern Ireland,Vehicle accident / death linked to hazardous transport,51.154771,-0.177791
+Europe,2022-12-27,2022,December,1,1,,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",53.108129,23.904938
+Europe,2022-04-03,2022,April,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",52.582508,23.6204
+Europe,2022-12-20,2022,December,1,,1,Belarus,Mixed or unknown,53.182603,23.88949
+Europe,2022-12-28,2022,December,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",53.176507,23.903781
+Europe,2022-01-24,2022,January,1,,1,Austria,Accidental death,48.091182,13.874002
+Europe,2022-03-01,2022,March,1,,1,Hungary,Vehicle accident / death linked to hazardous transport,47.92647,17.123797
+Europe,2022-04-11,2022,April,1,,1,Bosnia and Herzegovina,Violence,44.810044,15.863221
+Europe,2022-04-12,2022,April,1,,,Croatia,Drowning,45.289508,15.397338
+Europe,2022-12-20,2022,December,,1,2,Bosnia and Herzegovina,Drowning,45.10323,18.315164
+Europe,2022-12-08,2022,December,1,,1,Slovenia,Accidental death,45.584003,13.884767
+Europe,2022-08-31,2022,August,1,,1,Lithuania,"Harsh environmental conditions / lack of adequate shelter, food, water",54.839027,25.741381
+Europe,2022-12-23,2022,December,3,,2,Croatia,"Drowning,Harsh environmental conditions / lack of adequate shelter, food, water",45.181106,17.35699
+Europe,2022-03-10,2022,March,1,,1,France,Vehicle accident / death linked to hazardous transport,50.933989,2.045089
+Europe,2022-01-22,2022,January,1,,1,Belgium,Vehicle accident / death linked to hazardous transport,51.142063,2.873523
+Europe,2022-06-28,2022,June,1,,1,France,Violence,51.003393,2.254068
+Europe,2022-06-07,2022,June,1,,1,France,Vehicle accident / death linked to hazardous transport,51.000687,2.245517
+Europe,2023-01-01,2023,January,1,,,Greece,Vehicle accident / death linked to hazardous transport,40.95496299,25.65250242
+Europe,2023-01-05,2023,January,1,,1,Serbia,Sickness / lack of access to adequate healthcare,43.31568829,21.91337329
+Europe,2023-01-10,2023,January,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",56.09099932,27.94637954
+Europe,2023-01-10,2023,January,1,,,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",56.09099932,27.94637954
+Europe,2023-01-09,2023,January,1,,1,France,Accidental death,43.78517187,7.517307602
+Europe,2023-01-07,2023,January,1,,1,Poland,"Harsh environmental conditions / lack of adequate shelter, food, water",52.68455073,23.79601001
+Europe,2023-01-19,2023,January,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",51.762542,23.594236
+Europe,2023-01-12,2023,January,,,,Poland,"Harsh environmental conditions / lack of adequate shelter, food, water",52.096721,23.593233
+Europe,2023-01-13,2023,January,,,,Poland,"Harsh environmental conditions / lack of adequate shelter, food, water",52.096721,23.593233
+Europe,2023-01-31,2023,January,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",52.67688,23.884845
+Europe,2023-02-06,2023,February,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",52.69701401,23.91312178
+Europe,2023-02-12,2023,February,2,,2,Croatia,Mixed or unknown,45.105328,18.091913
+Europe,2023-02-10,2023,February,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",52.67119103,23.8807695
+Europe,2023-02-12,2023,February,1,1,,Poland,"Harsh environmental conditions / lack of adequate shelter, food, water",52.71974679,23.7347616
+Europe,2023-02-17,2023,February,18,,,Bulgaria,Vehicle accident / death linked to hazardous transport,42.78503234,23.44497954
+Europe,2023-02-18,2023,February,1,1,,Belarus,Violence,54.84912465,25.7893894
+Europe,2023-02-12,2023,February,2,1,1,Belarus,Drowning,53.20755259,23.85851448
+Europe,2023-02-12,2023,February,1,,1,Belarus,Mixed or unknown,52.69098745,23.73206356
+Europe,2023-02-26,2023,February,1,,1,Bulgaria,Vehicle accident / death linked to hazardous transport,42.21435908,25.31575994
+Europe,2023-03-12,2023,March,1,,1,Poland,Mixed or unknown,52.72529128,23.89764415
+Europe,2023-03-09,2023,March,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",55.71902599,26.88135017
+Europe,2023-03-13,2023,March,1,,,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",55.6957828,26.82886666
+Europe,2023-03-20,2023,March,1,,1,Bulgaria,Vehicle accident / death linked to hazardous transport,42.91895731,22.9429821
+Europe,2023-03-21,2023,March,1,,1,Poland,"Harsh environmental conditions / lack of adequate shelter, food, water",52.81520614,23.91170469
+Europe,2023-03-24,2023,March,1,,1,Poland,"Harsh environmental conditions / lack of adequate shelter, food, water",52.76905161,23.88146592
+Europe,2023-03-26,2023,March,1,,,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",53.34367742,23.78285108
+Europe,2023-04-07,2023,April,1,,1,Lithuania,"Harsh environmental conditions / lack of adequate shelter, food, water",55.45041386,26.33321014
+Europe,2023-04-16,2023,April,4,,,Greece,Vehicle accident / death linked to hazardous transport,40.88026438,25.87749861
+Europe,2023-04-09,2023,April,1,,1,Serbia,Vehicle accident / death linked to hazardous transport,45.13348146,19.19090108
+Europe,2023-03-09,2023,March,1,,,Serbia,Violence,44.98279529,19.64148282
+Europe,2023-04-18,2023,April,1,,1,Poland,Mixed or unknown,53.31423248,20.69328826
+Europe,2023-03-13,2023,March,1,,1,Serbia,Violence,44.5317838,19.22056448
+Europe,2023-04-19,2023,April,1,1,,North Macedonia,Violence,41.14856623,22.51278866
+Europe,2023-04-10,2023,April,1,,1,Belarus,Mixed or unknown,52.84605251,23.9989339
+Europe,2023-04-22,2023,April,1,,1,Poland,Mixed or unknown,52.66159198,23.49973911
+Europe,2023-04-17,2023,April,1,,1,Netherlands,Vehicle accident / death linked to hazardous transport,52.31064447,4.768272298
+Europe,2023-04-20,2023,April,1,,1,Belarus,Mixed or unknown,55.68072101,26.67905826
+Europe,2023-05-10,2023,May,1,,1,France,Vehicle accident / death linked to hazardous transport,50.93877074,1.906990602
+Europe,2023-04-23,2023,April,1,,1,Poland,Accidental death,52.80950129,23.93867414
+Europe,2023-05-05,2023,May,2,,,Poland,Vehicle accident / death linked to hazardous transport,53.04525704,23.55990998
+Europe,2023-05-18,2023,May,2,,2,Lithuania,Vehicle accident / death linked to hazardous transport,54.29384187,23.25060857
+Europe,2023-05-19,2023,May,1,,1,Serbia,Violence,45.7829178,19.10747798
+Europe,2023-05-24,2023,May,1,,,Poland,Mixed or unknown,53.19071809,23.8761528
+Europe,2023-05-31,2023,May,1,,1,France,Vehicle accident / death linked to hazardous transport,50.96905922,1.945131316
+Europe,2023-05-31,2023,May,1,,1,North Macedonia,Violence,42.33306902,21.95461367
+Europe,2023-06-06,2023,June,1,,1,Belarus,Drowning,53.2169472,23.85989034
+Europe,2023-06-06,2023,June,1,,,Slovenia,Vehicle accident / death linked to hazardous transport,45.77782028,14.22095962
+Europe,2023-07-04,2023,July,1,,1,France,Vehicle accident / death linked to hazardous transport,50.69652776,1.636039116
+Europe,2023-07-08,2023,July,2,,,Bulgaria,Vehicle accident / death linked to hazardous transport,42.48789659,26.51559573
+Europe,2023-07-13,2023,July,1,1,,Germany,Vehicle accident / death linked to hazardous transport,50.94794355,13.87246829
+Europe,2023-08-01,2023,August,1,,2,Hungary,Vehicle accident / death linked to hazardous transport,46.890955,19.647471
+Europe,2023-08-07,2023,August,1,,1,France,Mixed or unknown,44.90150817,6.718101639
+Europe,2023-08-12,2023,August,6,,6,France,Drowning,51.057026,1.617592
+Europe,2023-08-22,2023,August,18,,,Greece,Accidental death,40.93108598,25.91238872
+Europe,2023-08-23,2023,August,1,,,Greece,Accidental death,41.02645905,26.19302345
+Europe,2023-08-05,2023,August,1,,1,Belarus,Sickness / lack of access to adequate healthcare,52.46097657,23.38407512
+Europe,2023-08-21,2023,August,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",55.77352841,27.93216911
+Europe,2023-08-26,2023,August,1,,1,Greece,Vehicle accident / death linked to hazardous transport,40.86318839,25.9968034
+Europe,2023-08-30,2023,August,1,,1,Romania,Accidental death,45.77492842,21.21402
+Europe,2023-09-10,2023,September,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.57692894,21.94683048
+Europe,2023-09-30,2023,September,1,,1,France,Drowning,50.9903813,2.2254891
+Europe,2023-09-30,2023,September,1,,1,France,Vehicle accident / death linked to hazardous transport,50.94103779,1.88466906
+Europe,2023-09-26,2023,September,1,1,,France,Vehicle accident / death linked to hazardous transport,50.95084755,1.766839604
+Europe,2023-10-08,2023,October,1,,,France,Drowning,50.46293598,1.580049705
+Europe,2023-10-12,2023,October,2,,,Hungary,Vehicle accident / death linked to hazardous transport,46.39328972,19.73773434
+Europe,2023-10-13,2023,October,7,,,Germany,Vehicle accident / death linked to hazardous transport,48.24627651,12.410189
+Europe,2023-10-21,2023,October,1,1,,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",55.788042,26.928627
+Europe,2023-10-24,2023,October,2,1,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",55.7836984,27.31217859
+Europe,2023-10-23,2023,October,1,,1,France,Vehicle accident / death linked to hazardous transport,43.47008949,6.732626544
+Europe,2023-10-22,2023,October,1,,1,Poland,"Harsh environmental conditions / lack of adequate shelter, food, water",52.68924571,23.89150488
+Europe,2023-10-23,2023,October,1,,1,Poland,Vehicle accident / death linked to hazardous transport,52.57068806,23.32219548
+Europe,2023-10-26,2023,October,1,,1,Bulgaria,Vehicle accident / death linked to hazardous transport,42.49857251,25.99751316
+Europe,2023-10-27,2023,October,3,,,Serbia,Violence,46.15238907,19.9657312
+Europe,2023-10-29,2023,October,1,,,France,Accidental death,44.89668112,6.641941662
+Europe,2023-11-12,2023,November,1,,1,Albania,"Harsh environmental conditions / lack of adequate shelter, food, water",40.571899,21.019112
+Europe,2023-11-04,2023,November,1,,1,Poland,Violence,52.661763,23.734527
+Europe,2023-11-12,2023,November,1,,,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",56.001224,27.846376
+Europe,2023-11-10,2023,November,1,,,Croatia,Drowning,45.495112,15.372366
+Europe,2023-10-27,2023,October,2,,,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",56.038483,27.845911
+Europe,2023-11-12,2023,November,1,1,,Croatia,Drowning,45.595494,15.284295
+Europe,2023-11-11,2023,November,1,1,,Croatia,"Harsh environmental conditions / lack of adequate shelter, food, water",44.554378,15.430992
+Europe,2023-11-19,2023,November,1,,1,Croatia,Drowning,45.520571,15.325849
+Europe,2023-11-16,2023,November,2,,,France,Vehicle accident / death linked to hazardous transport,50.938806,1.907033
+Europe,2023-10-23,2023,October,2,1,1,Belarus,Mixed or unknown,56.041769,27.852292
+Europe,2023-11-22,2023,November,3,1,2,France,Drowning,50.642909,1.555323
+Europe,2023-11-27,2023,November,1,,,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",42.65467455,23.3594325
+Europe,2023-12-12,2023,December,1,,1,France,Vehicle accident / death linked to hazardous transport,50.901333,1.811752
+Europe,2023-12-15,2023,December,1,,1,France,Drowning,51.091614,1.900705
+Europe,2023-12-15,2023,December,1,,1,France,Sickness / lack of access to adequate healthcare,50.973741,1.742938
+Europe,2023-12-20,2023,December,,1,,Slovenia,Vehicle accident / death linked to hazardous transport,45.850061,15.687647
+Europe,2023-09-19,2023,September,1,,1,France,Vehicle accident / death linked to hazardous transport,50.96682,2.39823
+Europe,2023-11-06,2023,November,1,,1,France,Vehicle accident / death linked to hazardous transport,50.99236642,2.265664109
+Europe,2023-12-09,2023,December,1,,1,France,Accidental death,50.918544,1.824625
+Europe,2024-01-14,2024,January,5,,2,France,Drowning,50.783339,1.557977
+Europe,2024-01-06,2024,January,1,,1,Belarus,Violence,53.082469,23.88194
+Europe,2024-01-15,2024,January,1,,1,Spain,Drowning,36.340701,-6.165406
+Europe,2024-01-27,2024,January,1,,1,France,Vehicle accident / death linked to hazardous transport,50.94106,1.935196
+Europe,2024-02-01,2024,February,1,,,Romania,Violence,45.753,21.261113
+Europe,2024-02-08,2024,February,1,,1,France,Accidental death,48.881074,2.355238
+Europe,2024-02-19,2024,February,3,,,Serbia,Vehicle accident / death linked to hazardous transport,42.292593,21.709507
+Europe,2024-02-28,2024,February,1,,1,France,Drowning,50.882905,1.494784
+Europe,2024-03-03,2024,March,1,,1,France,Drowning,50.831984,2.208928
+Europe,2024-03-01,2024,March,1,,,Spain,Sickness / lack of access to adequate healthcare,36.873191,-2.485557
+Europe,2024-03-02,2024,March,1,,1,Belarus,Violence,55.82867,27.640773
+Europe,2024-03-06,2024,March,1,,1,Sweden,Sickness / lack of access to adequate healthcare,59.64949,17.934359
+Europe,2024-03-14,2024,March,1,,1,Poland,Mixed or unknown,52.786937,23.616016
+Europe,2024-02-29,2024,February,1,,,Poland,Mixed or unknown,52.817554,23.758437
+Europe,2024-04-02,2024,April,7,,,Albania,Vehicle accident / death linked to hazardous transport,40.213621,20.385672
+Europe,2024-03-31,2024,March,1,,,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",42.113881,26.808742
+Europe,2024-04-05,2024,April,1,,1,Belgium,Vehicle accident / death linked to hazardous transport,51.077033,2.705831
+Europe,2024-04-18,2024,April,1,,1,France,Vehicle accident / death linked to hazardous transport,51.018235,2.247674
+Europe,2024-04-23,2024,April,5,1,3,France,Drowning,50.76993,1.589003
+Europe,2024-03-18,2024,March,1,,1,Croatia,Drowning,45.572836,15.306824
+Europe,2024-04-25,2024,April,1,1,,Belarus,Mixed or unknown,56.088474,27.947781
+Europe,2024-03-09,2024,March,1,,1,Belarus,Violence,52.808965,23.963366
+Europe,2024-03-10,2024,March,1,,1,Belarus,Mixed or unknown,56.088474,27.947781
+Europe,2024-04-08,2024,April,1,,1,Belarus,Mixed or unknown,52.808965,23.963366
+Europe,2024-05-04,2024,May,1,,1,France,Drowning,50.985563,2.289943
+Europe,2024-05-03,2024,May,2,,,Belarus,Mixed or unknown,55.818491,27.531127
+Europe,2024-05-05,2024,May,1,,,Belarus,Mixed or unknown,52.749271,23.525935
+Europe,2024-05-09,2024,May,2,,2,Belarus,Violence,55.731807,26.892768
+Europe,2024-05-16,2024,May,4,,3,Croatia,Vehicle accident / death linked to hazardous transport,43.680861,16.649944
+Europe,2024-04-27,2024,April,2,,2,Ukraine,Drowning,48.010481,23.545184
+Europe,2024-05-16,2024,May,1,,1,Romania,Mixed or unknown,48.001976,23.628754
+Europe,2024-05-20,2024,May,1,,1,Romania,Mixed or unknown,47.995459,23.768627
+Europe,2024-05-06,2024,May,3,,3,Ukraine,Drowning,47.917692,24.109329
+Europe,2024-05-07,2024,May,1,,1,Romania,Drowning,47.914778,24.118216
+Europe,2024-05-12,2024,May,1,,,Montenegro,Mixed or unknown,43.189544,19.061455
+Europe,2024-06-25,2024,June,1,,1,Belarus,Mixed or unknown,55.920723,27.658568
+Europe,2024-07-11,2024,July,1,,1,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",41.716631,26.352908
+Europe,2024-07-12,2024,July,4,,,France,Drowning,50.789605,1.469252
+Europe,2024-07-19,2024,July,1,,1,France,Drowning,50.977592,1.839795
+Europe,2024-07-17,2024,July,1,1,,France,Drowning,51.02336,2.129114
+Europe,2024-07-28,2024,July,1,1,,France,Sickness / lack of access to adequate healthcare,50.98668,1.79036
+Europe,2024-07-10,2024,July,1,,1,Italy,Accidental death,43.794252,7.566159
+Europe,2024-07-31,2024,July,1,,1,Belarus,Violence,55.977965,27.806997
+Europe,2024-08-11,2024,August,2,,,France,Mixed or unknown,51.039086,2.047719
+Europe,2024-07-29,2024,July,1,,,France,Sickness / lack of access to adequate healthcare,50.958846,1.857719
+Europe,2024-08-02,2024,August,1,,1,France,Violence,50.949264,1.861564
+Europe,2024-08-22,2024,August,12,1,1,Bosnia and Herzegovina,Drowning,44.181763,19.366802
+Europe,2024-09-03,2024,September,12,4,,France,Drowning,50.876243,1.563584
+Europe,2024-01-07,2024,January,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.989157,21.41938
+Europe,2024-01-13,2024,January,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.179865,22.724359
+Europe,2024-08-15,2024,August,1,,1,North Macedonia,Vehicle accident / death linked to hazardous transport,41.989157,21.41938
+Europe,2024-09-15,2024,September,8,,1,France,"Harsh environmental conditions / lack of adequate shelter, food, water",50.808665,1.564878
+Europe,2024-09-12,2024,September,1,,1,Croatia,Drowning,45.420961,15.481262
+Europe,2024-09-02,2024,September,1,1,,Czechia,Vehicle accident / death linked to hazardous transport,50.408265,14.224176
+Europe,2024-09-12,2024,September,1,,1,France,Drowning,50.454347,1.572797
+Europe,2024-09-16,2024,September,1,,,Serbia,Vehicle accident / death linked to hazardous transport,42.558713,22.175191
+Europe,2024-10-05,2024,October,1,,,France,Accidental death,51.010532,1.698295
+Europe,2024-10-05,2024,October,3,1,2,France,Accidental death,51.010532,1.698295
+Europe,2024-10-05,2024,October,2,,2,Croatia,Vehicle accident / death linked to hazardous transport,45.308864,17.012328
+Europe,2024-10-08,2024,October,1,,1,Belarus,Violence,52.418886,23.316381
+Europe,2024-10-08,2024,October,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",55.904779,27.66735
+Europe,2024-10-17,2024,October,1,,,France,Drowning,50.939834,1.576214
+Europe,2024-10-23,2024,October,3,,,France,Drowning,51.000766,1.771722
+Europe,2024-10-27,2024,October,1,,1,France,Sickness / lack of access to adequate healthcare,50.906927,1.614525
+Europe,2024-10-26,2024,October,1,,,Greece,Vehicle accident / death linked to hazardous transport,41.27203,26.327823
+Europe,2024-09-06,2024,September,1,,1,Slovenia,Drowning,45.430875,15.228094
+Europe,2024-10-24,2024,October,1,,,Greece,Vehicle accident / death linked to hazardous transport,39.493529,20.37854
+Europe,2024-10-30,2024,October,1,,1,France,Drowning,50.640083,1.57409
+Europe,2024-10-30,2024,October,4,,1,France,Drowning,50.679566,1.568216
+Europe,2024-11-05,2024,November,2,,,France,Drowning,50.997423,1.760723
+Europe,2024-11-06,2024,November,1,,,France,Drowning,50.964381,1.837209
+Europe,2024-11-06,2024,November,2,,1,France,Drowning,50.997423,1.760723
+Europe,2024-11-07,2024,November,1,1,,Croatia,Sickness / lack of access to adequate healthcare,45.132157,18.226889
+Europe,2024-11-12,2024,November,2,,,France,Drowning,50.900062,1.6783
+Europe,2024-11-14,2024,November,1,,1,France,Drowning,50.964391,1.837378
+Europe,2024-11-15,2024,November,1,,1,Belarus,Mixed or unknown,53.032913,24.091445
+Europe,2024-11-17,2024,November,1,,,France,Drowning,50.989907,1.94618
+Europe,2024-11-20,2024,November,1,,1,France,Drowning,50.324715,1.545776
+Europe,2024-11-25,2024,November,1,,1,Montenegro,"Harsh environmental conditions / lack of adequate shelter, food, water",42.75436,19.65577
+Europe,2024-11-28,2024,November,1,,1,Poland,Mixed or unknown,53.906307,23.24726
+Europe,2024-12-04,2024,December,1,,1,Romania,"Harsh environmental conditions / lack of adequate shelter, food, water",47.921934,24.63022
+Europe,2024-12-06,2024,December,1,,1,Romania,Drowning,47.921934,24.63022
+Europe,2024-12-14,2024,December,2,,2,France,Violence,51.029621,2.230962
+Europe,2024-12-21,2024,December,1,,1,France,Drowning,50.739357,1.593705
+Europe,2024-12-08,2024,December,1,,,France,Drowning,50.925776,1.705953
+Europe,2024-12-29,2024,December,4,,4,France,Drowning,50.95086,1.766144
+Europe,2024-10-05,2024,October,,,,Bosnia and Herzegovina,Drowning,44.904627,19.31718
+Europe,2024-12-29,2024,December,3,,,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",42.697906,27.270417
+Europe,2024-10-22,2024,October,1,,1,Belarus,Violence,52.500681,23.401698
+Europe,2024-11-05,2024,November,1,,1,Belarus,Violence,55.817645,27.00396
+Europe,2024-11-06,2024,November,1,,1,Ukraine,Mixed or unknown,47.965739,24.746534
+Europe,2024-05-09,2024,May,11,,11,Romania,Drowning,47.983565,23.664453
+Europe,2024-05-09,2024,May,8,,8,Romania,Mixed or unknown,47.852655,24.647727
+Europe,2024-07-15,2024,July,5,,5,Romania,Mixed or unknown,47.821314,24.178062
+Europe,2024-05-16,2024,May,29,,29,Ukraine,Mixed or unknown,48.259718,22.378324
+Europe,2024-11-06,2024,November,10,,10,Ukraine,Mixed or unknown,48.223591,22.573332
+Europe,2024-08-31,2024,August,1,,1,Bosnia and Herzegovina,Mixed or unknown,44.818265,15.846525
+Europe,2024-10-01,2024,October,1,,1,Bosnia and Herzegovina,Drowning,44.542956,19.180776
+Europe,2025-01-11,2025,January,1,,1,France,Accidental death,50.952098,1.76496691
+Europe,2025-01-06,2025,January,2,,,Bulgaria,"Harsh environmental conditions / lack of adequate shelter, food, water",42.69790627,27.27041729
+Europe,2025-01-21,2025,January,1,,,Bosnia and Herzegovina,Vehicle accident / death linked to hazardous transport,44.876817,15.760792
+Europe,2025-01-22,2025,January,1,,1,France,Drowning,50.950073,1.763564
+Europe,2025-01-09,2025,January,1,,,France,Accidental death,51.00427151,2.308526343
+Europe,2025-02-04,2025,February,1,,1,France,Accidental death,50.93677641,1.909533016
+Europe,2025-02-06,2025,February,1,,1,Belarus,"Harsh environmental conditions / lack of adequate shelter, food, water",55.812252,26.972418
+Europe,2025-02-09,2025,February,2,,2,France,Drowning,50.425949,1.559403
+Europe,2025-02-15,2025,February,1,,,France,Drowning,50.968225,1.830112
+Europe,2025-02-05,2025,February,1,,1,Spain,Accidental death,37.24786561,-1.872580903
+Europe,2025-03-08,2025,March,1,,1,France,Sickness / lack of access to adequate healthcare,50.98068814,1.718233718
+Europe,2025-01-07,2025,January,1,,1,France,Vehicle accident / death linked to hazardous transport,51.00366315,2.304910413
+Europe,2025-03-18,2025,March,1,,1,France,"Harsh environmental conditions / lack of adequate shelter, food, water",50.678466,1.564299
+Europe,2025-03-20,2025,March,1,,,France,Mixed or unknown,51.032538,2.115447
+Europe,2025-04-18,2025,April,1,,1,United Kingdom of Great Britain and Northern Ireland,Mixed or unknown,51.07442409,1.40955782
+Europe,2025-01-22,2025,January,1,,1,Belarus,Violence,55.89644056,27.65490535

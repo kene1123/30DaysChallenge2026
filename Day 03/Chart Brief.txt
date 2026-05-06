@@ -1,0 +1,4 @@
+The chart compares search interest across different Easter-related activities using Google Trends data.
+Eac block represents a specific week and activity, wth size following the level of interest at tat point in time.
+
+Data Source: Google Trends (Jan 1st - Apr 3rd)
